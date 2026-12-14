@@ -1,0 +1,28 @@
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# .NET build output
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Visual Studio temporary files
+*.vsidx
